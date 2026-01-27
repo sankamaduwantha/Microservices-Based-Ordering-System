@@ -1,7 +1,9 @@
 package org.example.orderdepartment.controller;
 
+import com.base.base.dto.OrderEventDTO;
 import org.example.orderdepartment.common.WebClientResponse;
 import org.example.orderdepartment.dto.OrderDto;
+import org.example.orderdepartment.kafka.OrderProducer;
 import org.example.orderdepartment.service.OrderService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
@@ -16,6 +18,10 @@ public class OrderController {
     @Autowired
     private OrderService orderService;
 
+    @Autowired
+
+    private OrderProducer orderProducer;
+
     @GetMapping("/getallorders")
     public List<OrderDto> getorder(){
         return orderService.getAllOrders();
@@ -28,6 +34,11 @@ public class OrderController {
 
     @PostMapping(value = "/saveOrder")
     public WebClientResponse saveOrder(@RequestBody OrderDto dto){
+        OrderEventDTO orderEventDTO = new OrderEventDTO();
+        orderEventDTO.setMessage("order is commited");
+        orderEventDTO.setStatus("pending");
+        orderProducer.sendMessage(orderEventDTO);
+
         return orderService.saveOrder(dto);
     }
 

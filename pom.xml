@@ -18,6 +18,7 @@
     <module>orderDepartment</module>
     <module>inventoryDepartment</module>
     <module>productDepartment</module>
+      <module>base</module>
   </modules>
 
   <build>
