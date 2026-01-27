@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="Encoding">
-    <file url="file://$PROJECT_DIR$/inventoryDepartment/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/inventoryDepartment/src/main/resources" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/orderDepartment/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/orderDepartment/src/main/resources" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/productDepartment/src/main/java" charset="UTF-8" />
-    <file url="file://$PROJECT_DIR$/productDepartment/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/InventoryDepartment/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/InventoryDepartment/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/OrderDepartment/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/OrderDepartment/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ProductDepartment/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ProductDepartment/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/base/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
   </component>
